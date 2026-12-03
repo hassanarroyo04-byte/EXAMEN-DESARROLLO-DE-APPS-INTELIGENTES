@@ -121,7 +121,10 @@ except Exception:
   };
 }
 
+
 export default defineConfig({
+  base: '/EXAMEN-DESARROLLO-DE-APPS-INTELIGENTES/',
+
   plugins: [react(), tailwindcss(), botTtsPlugin()],
   resolve: {
     alias: {
@@ -129,3 +132,6 @@ export default defineConfig({
     },
   },
 });
+
+
+
